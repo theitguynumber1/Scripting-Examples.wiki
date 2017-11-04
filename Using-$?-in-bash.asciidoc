@@ -2,7 +2,9 @@
 # test() { return 1; };
 # test
 # echo $?
+1
 # test() { return 5; };
 # test
 #  echo $?
+5
 ----
